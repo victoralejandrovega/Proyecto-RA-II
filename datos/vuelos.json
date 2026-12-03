@@ -1,0 +1,912 @@
+[
+  {
+    "codigo": "AC-001",
+    "destino": "Cochamó",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-02",
+    "hora": "08:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-002",
+    "destino": "Puelo Bajo",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-02",
+    "hora": "09:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-003",
+    "destino": "Contao",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-02",
+    "hora": "10:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-004",
+    "destino": "Rio Negro",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-02",
+    "hora": "11:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-005",
+    "destino": "Pupelde",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-02",
+    "hora": "12:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-006",
+    "destino": "Chepu",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-02",
+    "hora": "14:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-007",
+    "destino": "Ayacara",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-02",
+    "hora": "15:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-008",
+    "destino": "Pillán",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-02",
+    "hora": "08:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-009",
+    "destino": "Reñihue",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-02",
+    "hora": "09:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-010",
+    "destino": "Isla Quenac",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-02",
+    "hora": "10:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-011",
+    "destino": "Palqui",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-02",
+    "hora": "11:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-012",
+    "destino": "Chaitén",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-02",
+    "hora": "12:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0.0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-013",
+    "destino": "Santa Bárbara",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-02",
+    "hora": "14:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-014",
+    "destino": "Cochamó",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-03",
+    "hora": "08:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-015",
+    "destino": "Puelo Bajo",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-03",
+    "hora": "09:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-016",
+    "destino": "Contao",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-03",
+    "hora": "10:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-017",
+    "destino": "Rio Negro",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-03",
+    "hora": "11:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-018",
+    "destino": "Pupelde",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-03",
+    "hora": "12:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-019",
+    "destino": "Chepu",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-03",
+    "hora": "14:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-020",
+    "destino": "Ayacara",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-03",
+    "hora": "15:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-021",
+    "destino": "Pillán",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-03",
+    "hora": "08:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-022",
+    "destino": "Reñihue",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-03",
+    "hora": "09:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-023",
+    "destino": "Isla Quenac",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-03",
+    "hora": "10:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-024",
+    "destino": "Palqui",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-03",
+    "hora": "11:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-025",
+    "destino": "Chaitén",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-03",
+    "hora": "12:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-026",
+    "destino": "Santa Bárbara",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-03",
+    "hora": "14:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-027",
+    "destino": "Cochamó",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-04",
+    "hora": "08:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-028",
+    "destino": "Puelo Bajo",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-04",
+    "hora": "09:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-029",
+    "destino": "Contao",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-04",
+    "hora": "10:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-030",
+    "destino": "Rio Negro",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-04",
+    "hora": "11:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-031",
+    "destino": "Pupelde",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-04",
+    "hora": "12:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-032",
+    "destino": "Chepu",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-04",
+    "hora": "14:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-033",
+    "destino": "Ayacara",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-04",
+    "hora": "15:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-034",
+    "destino": "Pillán",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-04",
+    "hora": "08:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-035",
+    "destino": "Reñihue",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-04",
+    "hora": "09:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-036",
+    "destino": "Isla Quenac",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-04",
+    "hora": "10:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-037",
+    "destino": "Palqui",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-04",
+    "hora": "11:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-038",
+    "destino": "Chaitén",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-04",
+    "hora": "12:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-039",
+    "destino": "Santa Bárbara",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-04",
+    "hora": "14:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-040",
+    "destino": "Cochamó",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-05",
+    "hora": "08:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-041",
+    "destino": "Puelo Bajo",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-05",
+    "hora": "09:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-042",
+    "destino": "Contao",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-05",
+    "hora": "10:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-043",
+    "destino": "Rio Negro",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-05",
+    "hora": "11:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-044",
+    "destino": "Pupelde",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-05",
+    "hora": "12:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-045",
+    "destino": "Chepu",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-05",
+    "hora": "14:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-046",
+    "destino": "Ayacara",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-05",
+    "hora": "15:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-047",
+    "destino": "Pillán",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-05",
+    "hora": "08:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-048",
+    "destino": "Reñihue",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-05",
+    "hora": "09:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-049",
+    "destino": "Isla Quenac",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-05",
+    "hora": "10:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-050",
+    "destino": "Palqui",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-05",
+    "hora": "11:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-051",
+    "destino": "Chaitén",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-05",
+    "hora": "12:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-052",
+    "destino": "Santa Bárbara",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-05",
+    "hora": "14:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-053",
+    "destino": "Cochamó",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-06",
+    "hora": "08:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-054",
+    "destino": "Puelo Bajo",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-06",
+    "hora": "09:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-055",
+    "destino": "Contao",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-06",
+    "hora": "10:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-056",
+    "destino": "Rio Negro",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-06",
+    "hora": "11:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-057",
+    "destino": "Pupelde",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-06",
+    "hora": "12:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-058",
+    "destino": "Chepu",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-06",
+    "hora": "14:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-059",
+    "destino": "Ayacara",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-06",
+    "hora": "15:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-060",
+    "destino": "Pillán",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-06",
+    "hora": "08:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-061",
+    "destino": "Reñihue",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-06",
+    "hora": "09:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-062",
+    "destino": "Isla Quenac",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-06",
+    "hora": "10:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-063",
+    "destino": "Palqui",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-06",
+    "hora": "11:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-064",
+    "destino": "Chaitén",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-06",
+    "hora": "12:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-065",
+    "destino": "Santa Bárbara",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-06",
+    "hora": "14:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-066",
+    "destino": "Cochamó",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-07",
+    "hora": "08:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-067",
+    "destino": "Puelo Bajo",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-07",
+    "hora": "09:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-068",
+    "destino": "Contao",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-07",
+    "hora": "10:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-069",
+    "destino": "Rio Negro",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-07",
+    "hora": "11:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-070",
+    "destino": "Pupelde",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-07",
+    "hora": "12:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-071",
+    "destino": "Chepu",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-07",
+    "hora": "14:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-072",
+    "destino": "Ayacara",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-07",
+    "hora": "15:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-073",
+    "destino": "Pillán",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-07",
+    "hora": "08:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-074",
+    "destino": "Reñihue",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-07",
+    "hora": "09:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-075",
+    "destino": "Isla Quenac",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-07",
+    "hora": "10:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-076",
+    "destino": "Palqui",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-07",
+    "hora": "11:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-077",
+    "destino": "Chaitén",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-07",
+    "hora": "12:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-078",
+    "destino": "Santa Bárbara",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-07",
+    "hora": "14:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-079",
+    "destino": "Cochamó",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-08",
+    "hora": "08:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-080",
+    "destino": "Puelo Bajo",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-08",
+    "hora": "09:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-081",
+    "destino": "Contao",
+    "avion": "CESSNA 310",
+    "fecha": "2026-12-08",
+    "hora": "10:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-082",
+    "destino": "Rio Negro",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-08",
+    "hora": "11:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-083",
+    "destino": "Pupelde",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-08",
+    "hora": "12:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-084",
+    "destino": "Chepu",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-08",
+    "hora": "14:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-085",
+    "destino": "Ayacara",
+    "avion": "CESSNA 208 CARAVAN",
+    "fecha": "2026-12-08",
+    "hora": "15:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-086",
+    "destino": "Pillán",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-08",
+    "hora": "08:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-087",
+    "destino": "Reñihue",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-08",
+    "hora": "09:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-088",
+    "destino": "Isla Quenac",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-08",
+    "hora": "10:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-089",
+    "destino": "Palqui",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-08",
+    "hora": "11:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-090",
+    "destino": "Chaitén",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-08",
+    "hora": "12:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  },
+  {
+    "codigo": "AC-091",
+    "destino": "Santa Bárbara",
+    "avion": "LET 410 UVP-E20",
+    "fecha": "2026-12-08",
+    "hora": "14:00",
+    "extraordinario": false,
+    "carga_usada_kg": 0,
+    "asientos_ocupados": []
+  }
+]

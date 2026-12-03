@@ -1,2 +1,5 @@
 from controlador.controlador_destinos import ControladorDestinos
 from controlador.controlador_vuelos import ControladorVuelos
+from controlador.controlador_clientes import ControladorClientes
+from controlador.controlador_reservas import ControladorReservas
+from controlador.almacenamiento import Almacenamiento
